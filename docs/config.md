@@ -73,9 +73,10 @@ Protocol:
 
 /// note
 You need to use protocol versions and not the MC version.  
-As an example, to support all 1.21 versions (State: 15th of february 2025) will you need to use the values `767`, `768` and `769`.
+As an example, to support all 1.21.x versions (1.21 through 1.21.11) would you use `767`, `768`, `769`, `770`, `771`, `772`, `773` and `774`.
 
-A full list of all available Protocol Versions can be found at https://minecraft.wiki/w/Protocol_version#Java_Edition_2
+A full list of all available Protocol Versions can be found at https://minecraft.wiki/w/Protocol_version#List_of_protocol_versions  
+(You need to open a fairly hidden list by pressing the `[show]` text)
 
 Be aware that only a selected number of versions may be translatable into readable MC versions by the plugin. Please see the [Supported Protocols](protocols.md) page for more.
 ///
