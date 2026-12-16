@@ -15,8 +15,8 @@
         <plugin.version>3.12.0</plugin.version>
         <plugin.description>Only allow specific client versions on your Network.</plugin.description>
         
-        <maven.compiler.target>21</maven.compiler.target>
-        <maven.compiler.source>21</maven.compiler.source>
+        <maven.compiler.target>25</maven.compiler.target>
+        <maven.compiler.source>25</maven.compiler.source>
     </properties>
     
     <modules>
